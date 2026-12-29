@@ -22,6 +22,7 @@
     },
     "hero_jVaWmY": {
       "type": "hero",
+      "disabled": true,
       "blocks": {
         "text_YLPk4p": {
           "type": "text",
