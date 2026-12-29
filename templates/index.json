@@ -13,10 +13,10 @@
       "type": "image-banner",
       "name": "Bild-Banner",
       "settings": {
-        "image_desktop": "shopify://shop_images/banner-desktop.jpg",
-        "image_mobile": "shopify://shop_images/banner-handy.jpg",
+        "image_desktop": "shopify://shop_images/banner-mix-desktop.jpg",
+        "image_mobile": "shopify://shop_images/banner-mix-handy.jpg",
         "link": "shopify://collections/halsketten",
-        "alt_text": "Trag, was dich antreibt. Felgen-Halsketten aus Edelstahl. Jetzt entdecken.",
+        "alt_text": "Trag, was dich antreibt. Halsketten aus Edelstahl für Autofans. Jetzt entdecken.",
         "section_width": "full-width"
       }
     },
