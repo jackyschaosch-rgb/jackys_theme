@@ -1,0 +1,154 @@
+{%- doc -%}
+  Banner that shows one finished image on desktop and another on mobile.
+  Text and button are part of the images, so images are never cropped and the
+  whole banner is one link.
+{%- enddoc -%}
+
+{% liquid
+  assign desktop_image = section.settings.image_desktop
+  assign mobile_image = section.settings.image_mobile | default: desktop_image
+  assign desktop_image = desktop_image | default: mobile_image
+  assign alt = section.settings.alt_text | default: desktop_image.alt
+
+  assign loading = 'lazy'
+  assign fetchpriority = 'auto'
+  if section.index == 1
+    assign loading = 'eager'
+    assign fetchpriority = 'high'
+  endif
+%}
+
+<div class="section-background"></div>
+<div class="section section--{{ section.settings.section_width }}">
+  <div class="image-banner">
+    {% if section.settings.link != blank %}
+      <a
+        class="image-banner__link"
+        href="{{ section.settings.link }}"
+      >
+    {% endif %}
+
+    {% if desktop_image != blank %}
+      <picture>
+        <source
+          media="(max-width: 749px)"
+          srcset="{{ mobile_image | image_url: width: 480 }} 480w, {{ mobile_image | image_url: width: 750 }} 750w, {{ mobile_image | image_url: width: 1080 }} 1080w, {{ mobile_image | image_url: width: 1500 }} 1500w"
+          sizes="100vw"
+          width="{{ mobile_image.width }}"
+          height="{{ mobile_image.height }}"
+        >
+        <img
+          class="image-banner__image"
+          src="{{ desktop_image | image_url: width: 1920 }}"
+          srcset="{{ desktop_image | image_url: width: 1000 }} 1000w, {{ desktop_image | image_url: width: 1440 }} 1440w, {{ desktop_image | image_url: width: 1920 }} 1920w, {{ desktop_image | image_url: width: 2880 }} 2880w, {{ desktop_image | image_url: width: 3840 }} 3840w"
+          sizes="100vw"
+          width="{{ desktop_image.width }}"
+          height="{{ desktop_image.height }}"
+          alt="{{ alt | escape }}"
+          loading="{{ loading }}"
+          fetchpriority="{{ fetchpriority }}"
+        >
+      </picture>
+    {% else %}
+      {{ 'hero-apparel-1' | placeholder_svg_tag: 'image-banner__placeholder' }}
+    {% endif %}
+
+    {% if section.settings.link != blank %}
+      </a>
+    {% endif %}
+  </div>
+</div>
+
+{% stylesheet %}
+  .image-banner__link,
+  .image-banner picture {
+    display: block;
+  }
+
+  .image-banner__link:focus-visible {
+    outline: var(--focus-outline-width) solid currentcolor;
+    outline-offset: calc(var(--focus-outline-width) * -1);
+  }
+
+  .image-banner__image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .image-banner__placeholder {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1912 / 823;
+  }
+
+  @media screen and (max-width: 749px) {
+    .image-banner__placeholder {
+      aspect-ratio: 4 / 5;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Bild-Banner",
+  "tag": "section",
+  "class": "section-wrapper",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Text und Button sind Teil der Bilder. Die Bilder werden nie zugeschnitten."
+    },
+    {
+      "type": "image_picker",
+      "id": "image_desktop",
+      "label": "Bild Desktop",
+      "info": "Querformat, ca. 1912 × 823 px"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile",
+      "label": "Bild Handy",
+      "info": "Hochformat, z. B. 1080 × 1350 px. Ohne Handybild wird das Desktop-Bild gezeigt."
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link",
+      "info": "Öffnet sich beim Klick auf das Banner."
+    },
+    {
+      "type": "text",
+      "id": "alt_text",
+      "label": "Text auf dem Bild",
+      "info": "Den Text aus dem Bild hier eintragen, für Google und Screenreader."
+    },
+    {
+      "type": "select",
+      "id": "section_width",
+      "label": "Breite",
+      "options": [
+        {
+          "value": "full-width",
+          "label": "Volle Breite"
+        },
+        {
+          "value": "page-width",
+          "label": "Seitenbreite"
+        }
+      ],
+      "default": "full-width"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Bild-Banner",
+      "category": "t:categories.banners"
+    }
+  ]
+}
+{% endschema %}
