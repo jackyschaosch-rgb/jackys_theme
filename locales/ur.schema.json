@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>ہم جلد از جلد آپ کا آرڈر شپ کرنے کے لیے تیزی سے کام کریں گے۔ آپ کا آرڈر شپ ہونے کے بعد، آپ کو مزید معلومات کے ساتھ ایک ای میل موصول ہوگی۔ آپ کے مقام کے لحاظ سے ترسیل کے اوقات مختلف ہو سکتے ہیں۔</p>"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "موبائل پر ہمیشہ آئیکن استعمال ہوتے ہیں",
     "applies_on_image_only": "صرف تصاویر پر لاگو ہوتا ہے",
     "aspect_ratio_adjusted": "کچھ لے آؤٹ میں ایڈجسٹ کیا گیا",
@@ -820,6 +821,7 @@
     "hide_logo_on_home_page": "ہوم پیج پر لوگو چھپائیں",
     "hide_padding": "پیڈنگ چھپائیں",
     "hide_unselected_variant_media": "غیر منتخب کردہ ویرینٹ کا میڈیا چھپائیں",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "افقی فاصلہ",
     "hotspot_color": "ہاٹ اسپاٹ کا رنگ",
     "horizontal_offset": "شیڈو کا افقی آف سیٹ",

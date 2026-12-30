@@ -323,6 +323,7 @@
     "heading_preset": "Otsikon esiasetus",
     "hide_padding": "Piilota reunatäyte",
     "hide_unselected_variant_media": "Piilota valitsemattomien versioiden media",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Vaakasuuntainen väli",
     "horizontal_offset": "Varjon vaakasuuntainen siirtymä",
     "hover_behavior": "Kohdistuksen toimintatapa",
@@ -1084,6 +1085,7 @@
     "disclosures": "Ilmoitukset"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "Mobiilissa käytetään aina karusellia.",
     "video_alt_text": "Kuvaile video avustavan teknologian käyttäjille",
     "video_autoplay": "Videot mykistetään oletusarvoisesti",

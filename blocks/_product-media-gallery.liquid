@@ -276,6 +276,14 @@
       "label": "t:settings.hide_unselected_variant_media"
     },
     {
+      "type": "checkbox",
+      "id": "match_media_alt",
+      "default": false,
+      "label": "t:settings.match_media_alt",
+      "info": "t:info.match_media_alt",
+      "visible_if": "{{ block.settings.hide_variants }}"
+    },
+    {
       "type": "header",
       "content": "t:content.padding"
     },

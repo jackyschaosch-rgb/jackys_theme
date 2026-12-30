@@ -317,6 +317,7 @@
     "full_width_on_mobile": "모바일에서 전체 너비",
     "heading_preset": "제목 사전 설정",
     "hide_unselected_variant_media": "선택되지 않은 이형 상품 미디어 숨기기",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "가로 간격",
     "horizontal_offset": "그림자 가로 오프셋",
     "hover_behavior": "호버 동작",
@@ -1084,6 +1085,7 @@
     "disclosures": "고지 사항"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "모바일에서는 항상 캐러셀이 사용됩니다.",
     "video_alt_text": "보조 기술 사용자를 위해 비디오를 설명하세요",
     "video_autoplay": "비디오는 기본적으로 음소거됩니다",

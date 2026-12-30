@@ -32,6 +32,11 @@
     assign selected_variant_media = selected_product.featured_media
   endif
 
+  assign match_media_alt = false
+  if block_settings.hide_variants and block_settings.match_media_alt
+    assign match_media_alt = true
+  endif
+
   assign first_3d_model = selected_product.media | where: 'media_type', 'model' | first
 
   if block_settings.hide_variants
@@ -129,6 +134,26 @@
     for media in selected_product.media
       if block_settings.hide_variants and variant_images contains media.src and sorted_media.size > 0
         continue
+      endif
+
+      # Hide media whose alt text names an option value that is not selected. The longest
+      # matching value wins, so that "Rose gold" is not mistaken for "gold".
+      if match_media_alt and media.alt != blank and media.id != selected_variant_media.id
+        assign names_other_value = false
+        for option in selected_product.options_with_values
+          assign matched_value = ''
+          for value in option.values
+            if media.alt contains value.name and value.name.size > matched_value.size
+              assign matched_value = value.name
+            endif
+          endfor
+          if matched_value != blank and matched_value != option.selected_value
+            assign names_other_value = true
+          endif
+        endfor
+        if names_other_value
+          continue
+        endif
       endif
 
       if media.id != selected_variant_media.id

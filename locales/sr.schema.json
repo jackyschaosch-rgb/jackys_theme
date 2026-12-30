@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>Radićemo brzo da bismo poslali vašu porudžbinu što je pre moguće. Kada porudžbina bude poslata, dobićete imejl sa daljim informacijama. Vreme isporuke se razlikuje u zavisnosti od vaše lokacije.</p>"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "Ikonice se uvek koriste na mobilnom uređaju",
     "applies_on_image_only": "Primenjuje se samo na slike",
     "aspect_ratio_adjusted": "Prilagođeno u nekim rasporedima",
@@ -821,6 +822,7 @@
     "hide_logo_on_home_page": "Sakrij logotip na početnoj stranici",
     "hide_padding": "Sakrij unutrašnju marginu",
     "hide_unselected_variant_media": "Sakrij medije neizabrane varijante",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Horizontalni razmak",
     "hotspot_color": "Boja interaktivne tačke",
     "horizontal_offset": "Horizontalno pomeranje senke",

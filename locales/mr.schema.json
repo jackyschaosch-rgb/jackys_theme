@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>तुमची ऑर्डर लवकरात लवकर शिप करण्यासाठी आम्ही तत्परतेने काम करू. तुमची ऑर्डर शिप झाल्यावर, तुम्हाला पुढील माहितीसह एक ईमेल मिळेल. डिलिव्हरीची वेळ तुमच्या ठिकाणानुसार बदलू शकते.</p>"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "मोबाइलवर नेहमी आयकन्स वापरले जातात",
     "applies_on_image_only": "फक्त इमेजेसना लागू होते",
     "aspect_ratio_adjusted": "काही लेआउट्समध्ये ॲडजस्ट केले आहे",
@@ -821,6 +822,7 @@
     "hide_logo_on_home_page": "होम पेजवर लोगो लपवा",
     "hide_padding": "पॅडिंग लपवा",
     "hide_unselected_variant_media": "निवडलेला नसलेला व्हेरिएंट मीडिया लपवा",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "आडवे अंतर",
     "hotspot_color": "हॉटस्पॉट रंग",
     "horizontal_offset": "शॅडो आडवे ऑफसेट",

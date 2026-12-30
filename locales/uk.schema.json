@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>Ми будемо працювати швидко, щоб відправити ваше замовлення якомога швидше. Після відправлення замовлення ви отримаєте електронний лист із подальшою інформацією. Час доставки залежить від вашого місцезнаходження.</p>"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "Значки завжди використовуються на мобільних пристроях",
     "applies_on_image_only": "Застосовується лише до зображень",
     "aspect_ratio_adjusted": "Скориговано в деяких макетах",
@@ -821,6 +822,7 @@
     "hide_logo_on_home_page": "Приховати логотип на головній сторінці",
     "hide_padding": "Приховати внутрішній відступ",
     "hide_unselected_variant_media": "Приховати мультимедіа невідмічених варіантів",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Горизонтальний інтервал",
     "hotspot_color": "Колір інтерактивної області",
     "horizontal_offset": "Горизонтальне зміщення тіні",

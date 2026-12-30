@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>Mēs rīkosimies ātri, lai nosūtītu tavu pasūtījumu pēc iespējas ātrāk. Kad pasūtījums būs nosūtīts, tu saņemsi e-pastu ar plašāku informāciju. Piegādes laiks atšķiras atkarībā no tavas atrašanās vietas.</p>"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "Mobilajās ierīcēs vienmēr tiek izmantotas ikonas",
     "applies_on_image_only": "Attiecas tikai uz attēliem",
     "aspect_ratio_adjusted": "Pielāgots dažos izkārtojumos",
@@ -821,6 +822,7 @@
     "hide_logo_on_home_page": "Paslēpt logotipu sākumlapā",
     "hide_padding": "Paslēpt iekšējo atkāpi",
     "hide_unselected_variant_media": "Paslēpt neatlasītā varianta multividi",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Horizontāla atstarpe",
     "hotspot_color": "Aktīvā punkta krāsa",
     "horizontal_offset": "Ēnas horizontālā nobīde",

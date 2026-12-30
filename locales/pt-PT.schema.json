@@ -333,6 +333,7 @@
     "full_width_on_mobile": "Largura total em telemóvel",
     "heading_preset": "Predefinição de título",
     "hide_unselected_variant_media": "Ocultar conteúdo multimédia de variantes não selecionadas",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Espaçamento horizontal",
     "horizontal_offset": "Deslocamento horizontal da sombra",
     "hover_behavior": "Comportamento ao pairar",
@@ -1084,6 +1085,7 @@
     "disclosures": "Divulgações"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "video_alt_text": "Descreva o vídeo para utilizadores de tecnologia de apoio",
     "video_autoplay": "Os vídeos serão silenciados por predefinição",
     "video_external": "Utilize um URL do YouTube ou do Vimeo",

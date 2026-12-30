@@ -334,6 +334,7 @@
     "full_width_on_mobile": "Volledige breedte op mobiel",
     "heading_preset": "Voorinstelling kop",
     "hide_unselected_variant_media": "Media van niet-geselecteerde variant verbergen",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Horizontale tussenruimte",
     "horizontal_offset": "Horizontale offset schaduw",
     "hover_behavior": "Gedrag bij hover",
@@ -1084,6 +1085,7 @@
     "disclosures": "Toelichtingen"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "Op mobiel wordt altijd een carrousel gebruikt",
     "video_alt_text": "Beschrijf de video voor gebruikers van ondersteunende technologie",
     "video_autoplay": "Video's worden standaard gedempt",

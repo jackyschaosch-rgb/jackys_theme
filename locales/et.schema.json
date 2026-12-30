@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>Töötame kiiresti, et lähetada sinu tellimus esimesel võimalusel. Kui tellimus on teele pandud, saad e-kirja lisateabega. Tarneajad sõltuvad sinu asukohast.</p>"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "Mobiilivaates kasutatakse alati ikoone",
     "applies_on_image_only": "Kehtib ainult piltidele",
     "aspect_ratio_adjusted": "Kohandatud osades paigutustes",
@@ -821,6 +822,7 @@
     "hide_logo_on_home_page": "Peida avalehel logo",
     "hide_padding": "Peida polsterdus",
     "hide_unselected_variant_media": "Peida valimata variandi meedia",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Horisontaalne vahe",
     "hotspot_color": "Kuumpunkti värv",
     "horizontal_offset": "Varju horisontaalne nihe",

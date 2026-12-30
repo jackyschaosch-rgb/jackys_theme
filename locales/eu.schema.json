@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>Azkar egingo dugu lan zure eskaera ahalik eta lasterren bidaltzeko. Eskaera bidalitakoan, mezu elektroniko bat jasoko duzu informazio gehiagorekin. Entregatzeko denborak zure kokapenaren araberakoak dira.</p>"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "Gailu mugikorretan beti erabiltzen dira ikonoak",
     "applies_on_image_only": "Irudietan soilik aplikatzen da",
     "aspect_ratio_adjusted": "Diseinu batzuetan doituta",
@@ -821,6 +822,7 @@
     "hide_logo_on_home_page": "Ezkutatu logotipoa hasierako orrian",
     "hide_padding": "Ezkutatu betegarria",
     "hide_unselected_variant_media": "Ezkutatu hautatu gabeko aldaeraren multimedia-edukia",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Tarte horizontala",
     "hotspot_color": "Sartze-puntuaren kolorea",
     "horizontal_offset": "Itzalaren desplazamendu horizontala",

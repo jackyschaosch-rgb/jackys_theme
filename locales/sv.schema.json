@@ -326,6 +326,7 @@
     "heading_preset": "Förinställning för rubrik",
     "hide_padding": "Dölj utfyllnad",
     "hide_unselected_variant_media": "Dölj media för ej valda varianter",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Horisontellt mellanrum",
     "horizontal_offset": "Skuggans horisontella förskjutning",
     "hover_behavior": "Hovringsbeteende",
@@ -1084,6 +1085,7 @@
     "disclosures": "Upplysningar"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "video_alt_text": "Beskriv videon för användare av hjälpmedelsteknik",
     "video_autoplay": "Videor kommer att vara tystade som standard",
     "video_external": "Använd en URL från YouTube eller Vimeo",

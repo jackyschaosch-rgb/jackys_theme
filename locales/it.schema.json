@@ -332,6 +332,7 @@
     "full_width_on_mobile": "Larghezza intera su dispositivo mobile",
     "heading_preset": "Preimpostazione intestazione",
     "hide_unselected_variant_media": "Nascondi contenuti multimediali delle varianti non selezionate",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Spaziatura orizzontale",
     "horizontal_offset": "Scostamento orizzontale ombra",
     "hover_behavior": "Comportamento al passaggio del mouse",
@@ -1084,6 +1085,7 @@
     "disclosures": "Informative"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "Sui dispositivi mobili viene sempre utilizzato il carosello.",
     "video_alt_text": "Descrivi il video per gli utenti di tecnologie assistive",
     "video_autoplay": "I video saranno senza audio per impostazione predefinita",

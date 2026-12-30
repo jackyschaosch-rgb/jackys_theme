@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>Traballaremos rapidamente para enviar o teu pedido o antes posible. Unha vez que se envíe o pedido, recibirás un correo electrónico con máis información. Os prazos de entrega varían en función da túa localización.</p>"
   },
   "info": {
+    "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "As iconas úsanse sempre nos móbiles",
     "applies_on_image_only": "Aplica só a imaxes",
     "aspect_ratio_adjusted": "Axustado nalgúns deseños",
@@ -821,6 +822,7 @@
     "hide_logo_on_home_page": "Ocultar o logotipo na páxina de inicio",
     "hide_padding": "Ocultar o recheo",
     "hide_unselected_variant_media": "Ocultar os elementos multimedia da variante non seleccionada",
+    "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Espazo horizontal",
     "hotspot_color": "Cor do punto activo",
     "horizontal_offset": "Desprazamento horizontal da sombra",
