@@ -75,6 +75,27 @@
               %}
             </li>
           {% endfor %}
+
+          {% # Extra rows: one per option value named in the setting. Only on single-page results, so loading more pages can't repeat them %}
+          {% if section.settings.variant_rows != blank and section.settings.layout_type == 'grid' and paginate.pages <= 1 %}
+            {% assign variant_rows = section.settings.variant_rows | split: ',' %}
+            {% for row in variant_rows %}
+              {% assign row_value = row | strip | downcase %}
+              {% assign row_started = false %}
+              {% for product in collection.products %}
+                {% for variant in product.variants %}
+                  {% assign variant_values = variant.options | join: '|' | downcase | split: '|' %}
+                  {% if row_value != blank and variant_values contains row_value %}
+                    <li class="product-grid__item{% unless row_started %} product-grid__item--row-start{% endunless %}">
+                      {% render 'product-variant-card', product: product, variant: variant, columns: 4 %}
+                    </li>
+                    {% assign row_started = true %}
+                    {% break %}
+                  {% endif %}
+                {% endfor %}
+              {% endfor %}
+            {% endfor %}
+          {% endif %}
         {% endcapture %}
 
         {% render 'product-grid',
@@ -88,6 +109,12 @@
     </div>
   </results-list>
 </collection-component>
+
+{% stylesheet %}
+  .product-grid__item--row-start {
+    grid-column-start: 1;
+  }
+{% endstylesheet %}
 
 {% schema %}
 {
@@ -168,6 +195,13 @@
       "step": 4,
       "default": 24,
       "visible_if": "{{ section.settings.enable_infinite_scroll == false }}"
+    },
+    {
+      "type": "text",
+      "id": "variant_rows",
+      "label": "t:settings.variant_rows",
+      "info": "t:info.variant_rows",
+      "visible_if": "{{ section.settings.layout_type == 'grid' }}"
     },
     {
       "type": "header",

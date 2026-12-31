@@ -82,4 +82,11 @@
   .variant-card__price {
     margin: 0;
   }
+
+  /* Collection grids run edge to edge on mobile, so the text needs its own inset there */
+  @media screen and (max-width: 749px) {
+    .collection-wrapper--full-width-on-mobile :is(.variant-card__title, .variant-card__price) {
+      padding-inline: var(--padding-xs);
+    }
+  }
 {% endstylesheet %}

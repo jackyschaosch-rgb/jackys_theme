@@ -25,9 +25,13 @@
     {% case section.settings.layout_type %}
       {% when 'grid' %}
         .product-grid--{{ section.id }}:is(.product-grid--grid) {
-          --product-grid-columns-desktop: repeat(auto-fill, minmax({{ product_card_size }}, 1fr));
+          {% if section.settings.variant_rows != blank %}
+            {% # At most four columns, so each extra variant row fills the grid %}
+            --product-grid-columns-desktop: repeat(auto-fill, minmax(max({{ product_card_size }}, (100% - {{ section.settings.columns_gap_horizontal | times: 3 }}px) / 4), 1fr));
+          {% else %}
+            --product-grid-columns-desktop: repeat(auto-fill, minmax({{ product_card_size }}, 1fr));
+          {% endif %}
         }
-
 
       {% when 'organic' %}
         {% assign large_span = 2 %}
