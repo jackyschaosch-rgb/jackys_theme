@@ -317,6 +317,7 @@
     "full_width_on_mobile": "Fuld bredde på mobil",
     "heading_preset": "Forudindstilling for overskrift",
     "hide_unselected_variant_media": "Skjul medier for ikke-valgte varianter",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Vandret afstand",
     "horizontal_offset": "Vandret forskydning af skygge",
@@ -1085,6 +1086,7 @@
     "disclosures": "Oplysninger"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "Karrusellen bruges altid på mobil",
     "video_alt_text": "Beskriv videoen for brugere af hjælpeteknologi",

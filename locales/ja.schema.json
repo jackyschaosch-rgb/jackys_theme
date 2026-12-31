@@ -334,6 +334,7 @@
     "full_width_on_mobile": "モバイルで全幅表示",
     "heading_preset": "見出しのプリセット",
     "hide_unselected_variant_media": "選択されていないバリエーションのメディアを非表示にする",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "水平方向の間隔",
     "horizontal_offset": "影の水平オフセット",
@@ -1085,6 +1086,7 @@
     "disclosures": "開示情報"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "video_alt_text": "支援技術のユーザーのために動画の説明を記述します",
     "video_autoplay": "動画はデフォルトでミュートになります",

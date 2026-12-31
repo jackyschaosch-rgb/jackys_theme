@@ -332,6 +332,7 @@
     "full_width_on_mobile": "在移动设备上使用全宽",
     "heading_preset": "标题预设",
     "hide_unselected_variant_media": "隐藏未选择的多属性媒体文件",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "水平间距",
     "horizontal_offset": "阴影水平偏移",
@@ -1085,6 +1086,7 @@
     "disclosures": "披露信息"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "video_alt_text": "为使用辅助技术的用户描述视频",
     "video_autoplay": "视频将默认静音",

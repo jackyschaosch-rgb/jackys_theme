@@ -320,6 +320,7 @@
     "full_width_on_mobile": "Pleine largeur sur mobile",
     "heading_preset": "Préréglage du titre",
     "hide_unselected_variant_media": "Masquer les supports multimédias des variantes non sélectionnées",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Espacement horizontal",
     "horizontal_offset": "Décalage horizontal de l'ombre",
@@ -1085,6 +1086,7 @@
     "disclosures": "Divulgations"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "Le carrousel est toujours utilisé sur mobile",
     "video_alt_text": "Décrivez la vidéo pour les utilisateurs de technologies d’assistance",

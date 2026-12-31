@@ -323,6 +323,7 @@
     "heading_preset": "Otsikon esiasetus",
     "hide_padding": "Piilota reunatäyte",
     "hide_unselected_variant_media": "Piilota valitsemattomien versioiden media",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Vaakasuuntainen väli",
     "horizontal_offset": "Varjon vaakasuuntainen siirtymä",
@@ -1085,6 +1086,7 @@
     "disclosures": "Ilmoitukset"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "Mobiilissa käytetään aina karusellia.",
     "video_alt_text": "Kuvaile video avustavan teknologian käyttäjille",

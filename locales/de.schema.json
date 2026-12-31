@@ -318,6 +318,7 @@
     "full_width_on_mobile": "Volle Breite auf Mobilgeräten",
     "heading_preset": "Überschriften-Voreinstellung",
     "hide_unselected_variant_media": "Medien für nicht ausgewählte Varianten ausblenden",
+    "variant_rows": "Zusätzliche Variantenreihen",
     "match_media_alt": "Medien nach Alt-Text zuordnen",
     "horizontal_gap": "Horizontaler Abstand",
     "horizontal_offset": "Horizontaler Schattenversatz",
@@ -1085,6 +1086,7 @@
     "disclosures": "Pflichtangaben"
   },
   "info": {
+    "variant_rows": "Optionswerte mit Komma getrennt, z. B. Gunmetal, Gold, Silber. Für jeden Wert erscheint eine weitere Reihe.",
     "match_media_alt": "Blendet auch Medien aus, deren Alt-Text einen nicht ausgewählten Optionswert nennt, z. B. eine andere Farbe.",
     "video_alt_text": "Beschreibe das Video für Benutzer von Hilfstechnologien",
     "video_autoplay": "Videos werden standardmäßig stummgeschaltet",

@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>અમે શક્ય તેટલી વહેલી તકે તમારો ઑર્ડર શિપ કરવા માટે ઝડપથી કામ કરીશું. એકવાર તમારો ઑર્ડર શિપ થઈ જાય, પછી તમને વધુ માહિતી સાથેનો ઇમેઇલ મળશે. ડિલિવરીનો સમય તમારા લોકેશનના આધારે બદલાય છે.</p>"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "આઇકનનો હંમેશાં મોબાઇલ પર ઉપયોગ થાય છે",
     "applies_on_image_only": "માત્ર ઇમેજ પર લાગુ પડે છે",
@@ -822,6 +823,7 @@
     "hide_logo_on_home_page": "હોમ પેજ પર લોગો છુપાવો",
     "hide_padding": "પેડિંગ છુપાવો",
     "hide_unselected_variant_media": "પસંદ ન કરેલ વેરિઅન્ટ મીડિયા છુપાવો",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "આડી જગ્યા",
     "hotspot_color": "હૉટસ્પૉટનો રંગ",

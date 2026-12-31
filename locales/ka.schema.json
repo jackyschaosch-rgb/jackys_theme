@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>ჩვენ სწრაფად ვიმუშავებთ, რათა შენი შეკვეთა რაც შეიძლება მალე გამოიგზავნოს. შეკვეთის გაგზავნის შემდეგ მიიღებ ელფოსტას დამატებითი ინფორმაციით. მიწოდების დრო შენს ლოკაციაზეა დამოკიდებული.</p>"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "ხატულები ყოველთვის გამოიყენება მობილურზე",
     "applies_on_image_only": "ვრცელდება მხოლოდ სურათებზე",
@@ -822,6 +823,7 @@
     "hide_logo_on_home_page": "ლოგოს დამალვა მთავარ გვერდზე",
     "hide_padding": "შიდა ველის დამალვა",
     "hide_unselected_variant_media": "ამოურჩეველი ვარიანტის მედიის დამალვა",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "ჰორიზონტალური დაშორება",
     "hotspot_color": "ცხელი წერტილის ფერი",

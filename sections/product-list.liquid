@@ -46,6 +46,30 @@
             <!--@list/split-->
           {% endunless %}
         {% endfor %}
+
+        {% # Extra rows: one per option value named in the setting, showing the matching variant of each product %}
+        {% if section.settings.variant_rows != blank and section.settings.layout_type == 'grid' and section.settings.carousel_on_mobile == false %}
+          {% assign variant_rows = section.settings.variant_rows | split: ',' %}
+          {% for row in variant_rows %}
+            {% assign row_value = row | strip | downcase %}
+            {% for product in section.settings.collection.products limit: max_items %}
+              {% for variant in product.variants %}
+                {% assign variant_values = variant.options | join: '|' | downcase | split: '|' %}
+                {% if row_value != blank and variant_values contains row_value %}
+                  <!--@list/split-->
+                  <div class="resource-list__item">
+                    {% render 'product-variant-card',
+                      product: product,
+                      variant: variant,
+                      columns: section.settings.columns
+                    %}
+                  </div>
+                  {% break %}
+                {% endif %}
+              {% endfor %}
+            {% endfor %}
+          {% endfor %}
+        {% endif %}
       {% endpaginate %}
     {% else %}
       {% for i in (1..max_items) %}
@@ -143,6 +167,13 @@
       "max": 16,
       "step": 1,
       "default": 4
+    },
+    {
+      "type": "text",
+      "id": "variant_rows",
+      "label": "t:settings.variant_rows",
+      "info": "t:info.variant_rows",
+      "visible_if": "{{ section.settings.layout_type == 'grid' and section.settings.carousel_on_mobile == false }}"
     },
     {
       "type": "range",

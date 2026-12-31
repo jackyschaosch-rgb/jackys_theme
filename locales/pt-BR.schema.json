@@ -323,6 +323,7 @@
     "heading_preset": "Predefinição de título",
     "hide_padding": "Ocultar preenchimento",
     "hide_unselected_variant_media": "Ocultar mídia de variante não selecionada",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Espaçamento horizontal",
     "horizontal_offset": "Deslocamento horizontal da sombra",
@@ -1085,6 +1086,7 @@
     "disclosures": "Divulgações"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "video_alt_text": "Descreva o vídeo para usuários de tecnologia assistiva",
     "video_autoplay": "Os vídeos ficarão sem som por padrão",

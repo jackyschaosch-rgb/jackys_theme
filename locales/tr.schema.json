@@ -331,6 +331,7 @@
     "full_width_on_mobile": "Mobilde tam genişlik",
     "heading_preset": "Başlık ön ayarı",
     "hide_unselected_variant_media": "Seçili olmayan varyasyon medyasını gizle",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Yatay boşluk",
     "horizontal_offset": "Gölge yatay ofseti",
@@ -1085,6 +1086,7 @@
     "disclosures": "Bildirimler"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "video_alt_text": "Yardımcı teknoloji kullanıcıları için videoyu açıklayın",
     "video_autoplay": "Videolar varsayılan olarak sessize alınır",

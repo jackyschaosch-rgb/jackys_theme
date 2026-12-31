@@ -315,6 +315,7 @@
     "full_width_on_mobile": "เต็มความกว้างบนมือถือ",
     "heading_preset": "ค่าที่ตั้งไว้ล่วงหน้าสำหรับหัวเรื่อง",
     "hide_unselected_variant_media": "ซ่อนสื่อของตัวเลือกสินค้าที่ไม่ได้เลือก",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "ช่องว่างแนวนอน",
     "horizontal_offset": "ระยะห่างแนวนอนของเงา",
@@ -1085,6 +1086,7 @@
     "disclosures": "การเปิดเผยข้อมูล"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "video_alt_text": "โปรดอธิบายวิดีโอสำหรับผู้ใช้เทคโนโลยีความช่วยเหลือพิเศษ",
     "video_autoplay": "วิดีโอจะถูกปิดเสียงตามค่าเริ่มต้น",

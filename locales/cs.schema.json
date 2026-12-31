@@ -317,6 +317,7 @@
     "full_width_on_mobile": "Celá šířka na mobilu",
     "heading_preset": "Předvolba nadpisu",
     "hide_unselected_variant_media": "Skrýt média nevybrané varianty",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Vodorovná mezera",
     "horizontal_offset": "Vodorovný posun stínu",
@@ -1085,6 +1086,7 @@
     "disclosures": "Prohlášení"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "video_alt_text": "Popište video pro uživatele asistivních technologií",
     "video_autoplay": "Videa budou ve výchozím nastavení ztlumená",

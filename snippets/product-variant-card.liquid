@@ -1,0 +1,85 @@
+{%- doc -%}
+  Renders a simple linked card for one product variant: image, title with the variant name, and price.
+  Used for the extra option rows in the product list section.
+
+  @param {product} product - The product the variant belongs to
+  @param {variant} variant - The variant to show
+  @param {number} [columns] - Number of desktop columns, used for the image sizes
+
+  @example
+  {% render 'product-variant-card', product: product, variant: variant, columns: 4 %}
+{%- enddoc -%}
+
+{% liquid
+  assign card_media = variant.featured_image | default: product.featured_image
+  assign desktop_width = 100.0 | divided_by: columns | default: 25
+  assign image_sizes = '(min-width: 750px) [width]vw, 50vw' | replace: '[width]', desktop_width
+
+  if settings.currency_code_enabled_product_cards
+    assign price = variant.price | money_with_currency
+    assign compare_at_price = variant.compare_at_price | money_with_currency
+  else
+    assign price = variant.price | money
+    assign compare_at_price = variant.compare_at_price | money
+  endif
+%}
+
+<a
+  class="variant-card"
+  href="{{ variant.url }}"
+>
+  {% if card_media != blank %}
+    {{
+      card_media
+      | image_url: width: 1200
+      | image_tag:
+        class: 'variant-card__image',
+        loading: 'lazy',
+        widths: '240, 352, 480, 720, 960, 1200',
+        sizes: image_sizes,
+        alt: ''
+    }}
+  {% endif %}
+  <span class="variant-card__title">
+    {{- product.title | escape }} – {{ variant.title | escape -}}
+  </span>
+  <span class="variant-card__price h6">
+    {% if variant.compare_at_price > variant.price %}
+      <span class="visually-hidden">{{ 'content.price_sale' | t }}&nbsp;</span>
+      <bdi>{{ price }}</bdi>
+      <span class="visually-hidden">{{ 'content.price_regular' | t }}&nbsp;</span>
+      <s><bdi>{{ compare_at_price }}</bdi></s>
+    {% else %}
+      <bdi>{{ price }}</bdi>
+    {% endif %}
+    {% unless variant.available %}
+      · {{ 'content.product_badge_sold_out' | t }}
+    {% endunless %}
+  </span>
+</a>
+
+{% stylesheet %}
+  .variant-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    color: var(--color-foreground);
+    text-decoration: none;
+  }
+
+  .variant-card__image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .variant-card__title {
+    padding-block-start: 4px;
+    overflow-wrap: anywhere;
+  }
+
+  .variant-card__price {
+    margin: 0;
+  }
+{% endstylesheet %}

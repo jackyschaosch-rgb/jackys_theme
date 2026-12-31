@@ -325,6 +325,7 @@
     "heading_preset": "Forhåndsinnstilling for overskrift",
     "hide_padding": "Skjul utfylling",
     "hide_unselected_variant_media": "Skjul medier for varianter som ikke er valgt",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Vannrett mellomrom",
     "horizontal_offset": "Vannrett forskyvning for skygge",
@@ -1085,6 +1086,7 @@
     "disclosures": "Opplysninger"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "Karusell brukes alltid på mobil",
     "video_alt_text": "Beskriv videoen for brukere av hjelpeteknologi",

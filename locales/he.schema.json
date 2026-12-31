@@ -206,6 +206,7 @@
     "work_quickly_to_ship": "<p>נעבוד מהר כדי לשלוח את ההזמנה שלך בהקדם האפשרי. לאחר שההזמנה שלך תישלח, תקבל דוא&quot;ל עם מידע נוסף. זמני האספקה משתנים בהתאם למיקומך.</p>"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "actions_display_style": "תמיד נעשה שימוש בסמלים בנייד",
     "applies_on_image_only": "חל על תמונות בלבד",
@@ -821,6 +822,7 @@
     "hide_logo_on_home_page": "הסתר לוגו בדף הבית",
     "hide_padding": "הסתרת ריפוד",
     "hide_unselected_variant_media": "הסתר מדיה של גרסה שלא נבחרה",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "מרווח אופקי",
     "hotspot_color": "צבע נקודה חמה",

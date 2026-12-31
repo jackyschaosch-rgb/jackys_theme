@@ -334,6 +334,7 @@
     "full_width_on_mobile": "Volledige breedte op mobiel",
     "heading_preset": "Voorinstelling kop",
     "hide_unselected_variant_media": "Media van niet-geselecteerde variant verbergen",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "Horizontale tussenruimte",
     "horizontal_offset": "Horizontale offset schaduw",
@@ -1085,6 +1086,7 @@
     "disclosures": "Toelichtingen"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "Op mobiel wordt altijd een carrousel gebruikt",
     "video_alt_text": "Beschrijf de video voor gebruikers van ondersteunende technologie",

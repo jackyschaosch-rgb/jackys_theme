@@ -323,6 +323,7 @@
     "heading_preset": "標題預設",
     "hide_padding": "隱藏內距",
     "hide_unselected_variant_media": "隱藏未選取子類的多媒體檔案",
+    "variant_rows": "Extra variant rows",
     "match_media_alt": "Match media by alt text",
     "horizontal_gap": "水平間距",
     "horizontal_offset": "陰影水平位移",
@@ -1085,6 +1086,7 @@
     "disclosures": "資訊揭露"
   },
   "info": {
+    "variant_rows": "Option values separated by commas, such as Black, Gold, Silver. Each value adds another row.",
     "match_media_alt": "Also hides media whose alt text names an option value that isn't selected, such as another color.",
     "carousel_layout_on_mobile": "在行動裝置上一律使用輪播",
     "video_alt_text": "為使用輔助技術的使用者描述影片",
