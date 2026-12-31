@@ -128,16 +128,28 @@
             "padding-inline-end": 0
           },
           "blocks": {}
+        },
+        "menu_footer": {
+          "type": "menu",
+          "settings": {
+            "menu": "footer",
+            "heading": "Informationen",
+            "menu_spacing": 8,
+            "heading_preset": "h5",
+            "link_preset": "paragraph"
+          },
+          "blocks": {}
         }
       },
       "block_order": [
         "group_H6VpwJ",
+        "menu_footer",
         "email_signup_crihX7"
       ],
       "name": "t:names.footer",
       "settings": {
         "section_width": "page-width",
-        "gap": 20,
+        "gap": 40,
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 30,
         "padding-block-end": 30

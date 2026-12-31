@@ -300,6 +300,65 @@
                 "padding-inline-end": 0
               },
               "blocks": {}
+            },
+            "accordion_infos": {
+              "type": "accordion",
+              "settings": {
+                "icon": "plus",
+                "dividers": true,
+                "type_preset": "h6",
+                "padding-block-start": 12
+              },
+              "blocks": {
+                "versand": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Versand & Lieferung"
+                  },
+                  "blocks": {
+                    "text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Wir liefern innerhalb der Schweiz mit der Schweizerischen Post. Die voraussichtliche Lieferzeit beträgt 4–5 Werktage.</p><p>Der Versand kostet CHF 9, ab CHF 70 Bestellwert ist er kostenlos.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text"
+                  ]
+                },
+                "fragen": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Fragen zum Produkt"
+                  },
+                  "blocks": {
+                    "text": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Schreib uns über das <a href=\"/pages/contact\">Kontaktformular</a> oder schau bei den <a href=\"/pages/faq\">häufig gestellten Fragen</a> vorbei.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text"
+                  ]
+                }
+              },
+              "block_order": [
+                "versand",
+                "fragen"
+              ]
             }
           },
           "block_order": [
@@ -307,7 +366,8 @@
             "divider_VJhene",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",
-            "text_aEtTtq"
+            "text_aEtTtq",
+            "accordion_infos"
           ]
         }
       },
